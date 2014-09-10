@@ -13,5 +13,5 @@ project/
       annotations/
          project.rdf
    data/
-            (not mandatory but recommended)
+      (not mandatory but recommended)
 ```
