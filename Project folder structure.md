@@ -10,7 +10,7 @@ project/
       terms/
          *.owl
          user_terms.owl
-      annotations
+      annotations/
          project.rdf
    data/
             (not mandatory but recommended)
