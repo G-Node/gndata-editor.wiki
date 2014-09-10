@@ -1,4 +1,4 @@
-Just a short howto for using the scala console for the gndata-editor inside IDEA. This can be very handy for trying out project code in a more interactive way.
+Just a short howto for using the scala console for the gndata-editor project inside IDEA. This can be very handy for trying out project code in a more interactive way.
 
 1. Go to `File` --> `Project Structure`.
 2. Under `Global Libraries` click the `+` button and select `From Maven ...`
