@@ -1,12 +1,12 @@
 
 getting a project overview
 
-- which type(s) of experiment are mainly addressed in this study?
-- how large (file size) is the study?
+- which type(s) of experiment are mainly addressed in this project/study?
+- how large (file sizes) is the project?
 - how many recording sessions were done?
 - how long does the project last?
 - when was the last experiment done?
-- who involved in the project?
+- who is involved in the project?
 
 
 metadata access
