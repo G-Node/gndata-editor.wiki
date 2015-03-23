@@ -1,6 +1,6 @@
 Available browsers/editors
 
-Protege (of source)
+Protege (of course)
 http://protege.stanford.edu/
 
 Some RDF file-like editor (has demo movie)
